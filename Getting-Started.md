@@ -1,9 +1,9 @@
 ## Prerequisites
 
-[Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
-[IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
-[Gradle](https://gradle.org/install/) (Optional) Required for development, gradle wrapper can be used to run stand-alone
-[Git](https://git-scm.com/downloads/)
+* [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+* [Gradle](https://gradle.org/install/) (Optional) Required for development, gradle wrapper can be used to run stand-alone
+* [Git](https://git-scm.com/downloads/)
 
 ## Note for Eclipse Users
 We support the use of IntelliJ as our IDE and assumes you use the same, support won't be given to those using alternative IDE's
@@ -30,7 +30,7 @@ Setup the project SDK and Import as a gradle project
 
 Create a libs folder and add any [external libraries](https://github.com/hestia-rsps/hestia/wiki/Repositories)
 
-The [Hestia game-server](https://github.com/hestia-rsps/hestia) will require a cache added in the directory /data/cache/
+The [Hestia game-server](https://github.com/hestia-rsps/hestia) will require a cache added in the directory `/data/cache/`
 This can be specified in the settings.yaml
 
 ### Initiating the build
