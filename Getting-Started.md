@@ -16,7 +16,7 @@ _File -> New -> Project from Version Control -> Git_
 
 ![](https://i.imgur.com/ZTzlIfa.png)
 
-Get the GitHub clone link from the required repository, for more details on which repositories to use see: TODO
+Get the GitHub clone link from the required repository, for more details on which repositories to use see: [Repositories](https://github.com/hestia-rsps/hestia/wiki/Repositories)
 
 ![](https://i.imgur.com/hs9KRm2.png)
 
@@ -28,11 +28,11 @@ Setup the project SDK and Import as a gradle project
 
 ### Setup the Workspace
 
-Create a libs folder and add any external libraries, list found here: TODO
+Create a libs folder and add any [external libraries](https://github.com/hestia-rsps/hestia/wiki/Repositories)
 
 The [Hestia game-server](https://github.com/hestia-rsps/hestia) will require a cache added in the directory /data/cache/
 This can be specified in the settings.yaml
 
 ### Initiating the build
-Once Intelli has indexed and gradle has built you will be able to launch the server
+Once Intelli has indexed and Gradle has built you will be able to launch the server
 ![](https://i.imgur.com/MFAtBBh.png)
