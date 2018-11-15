@@ -1,8 +1,8 @@
-How to add multi-port & lobby support to a client to allow multiple worlds to be hosted per ip address.
+How to add multi-port & lobby support to a client to allow multiple worlds to be hosted per IP address.
 
 Settings.java add
-`public static final boolean SERVER_PORTS = true;`
-`public static boolean LOBBY = true;`
+`public static final boolean SERVER_PORTS = true;
+public static boolean LOBBY = true;`
 
 Class188_Sub1_Sub2.java
 Refactored
