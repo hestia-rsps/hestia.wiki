@@ -1,12 +1,12 @@
 How to add multi-port & lobby support to a client to allow multiple worlds to be hosted per IP address.
 
 Settings.java add
-`public static final boolean SERVER_PORTS = true;
-public static boolean LOBBY = true;`
+```public static final boolean SERVER_PORTS = true;
+public static boolean LOBBY = true;```
 
 Class188_Sub1_Sub2.java
 Refactored
-`static final boolean switchWorld(int id, byte b, String address) {
+```static final boolean switchWorld(int id, byte b, String address) {
 		anInt9341++;
 		if (b != 27) {
 			anIntArray9345 = null;
@@ -28,9 +28,9 @@ Refactored
 				}
 			}
 			return true;
-		}`
+		}```
 Non
-`static final boolean method1899(int i, byte b, String string) {
+```static final boolean method1899(int i, byte b, String string) {
 		anInt9341++;
 		if (b != 27) {
 			anIntArray9345 = null;
@@ -49,17 +49,17 @@ Non
 				}
 			}
 			return true;
-		}`
+		}```
 
 
 Add
-`if(Settings.SERVER_PORTS) {
+```if(Settings.SERVER_PORTS) {
 				Class181.server.firstPort = Class181.server.secondPort = Settings.getPortId(0) + 1 + Class181.server.id;
-			}`
+			}```
 
 Node_Sub38_Sub28.java
 Refactored
-`static final void loginToLobby(String password, String username, byte b) {
+```static final void loginToLobby(String password, String username, byte b) {
 		Node_Sub38_Sub23.anInt10347 = -1;
 		if(!Settings.LOBBY && Settings.SERVER_PORTS) {
 			Class181.server.firstPort = Class181.server.secondPort = 1 + Class181.server.id;
@@ -67,23 +67,23 @@ Refactored
 		Class320_Sub23.loginConnection = (Settings.LOBBY) ? Class218.lobbyConnection : Class218.serverConnection;
 		Class159.loginType = (Settings.LOBBY) ? 1 : 2;
 		Class129.method1556(false, username, true, false, password);
-	}`
+	}```
 Not
-`static final void loginToLobby(String password, String username, byte b) {
+```static final void loginToLobby(String password, String username, byte b) {
 		Node_Sub38_Sub23.anInt10347 = -1;
 		//makes it use world stream
 		Class320_Sub23.aClass123_8432 = Class218.aClass123_2566;//Class218.aClass123_2560;
 		Class159.loginType = 2; //1;
 		Class129.method1556(false, username, true, false, password);
-	}`
+	}```
 Non
-`if(!Settings.LOBBY && Settings.SERVER_PORTS) {
+```if(!Settings.LOBBY && Settings.SERVER_PORTS) {
 			Class181.server.firstPort = Class181.server.secondPort = Settings.getPortId(0) + 1 + Class181.server.id;
-		}`
+		}```
 
 Class197.java
 Refactored
-final SignlinkRequest openSocket(byte b, SignLink signlink, int port) {
+```final SignlinkRequest openSocket(byte b, SignLink signlink, int port) {
 		openSocketCallCount++;
 		if (b > -18) {
 			ipAddress = null;
@@ -93,12 +93,12 @@ final SignlinkRequest openSocket(byte b, SignLink signlink, int port) {
 			port = !useFirstPort ? firstPort : secondPort;
 		}
 		return signlink.openSocket(ipAddress, true, useProxy, port);
-	}`
+	}```
 Non
-`final Class241 method2000(byte b, SignLink signlink) {
+```final Class241 method2000(byte b, SignLink signlink) {
 		anInt2418++;
 		if (b > -18) {
 			ipadress = null;
 		}
 		return signlink.method3629(ipadress, true, aBoolean2414, !aBoolean2420 ? firstPort : secondPort);
-	}`
+	}```
