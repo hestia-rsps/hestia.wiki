@@ -15,7 +15,8 @@
 | Component Class | Component Function | Usage |
 | --- | --- | --- |
 | Position|- The coordinates in 3d space: x, y & plane | - |
-| ViewDistance | How far an entity can see, in tiles. | Read-only |
+| PlayerViewDistance | How far away an entity can see players, in tiles. | Read-only |
+| MobViewDistance | How far away an entity can see mobs, in tiles. | Read-only |
 | Viewport | the local entities within view distance | Read-only |
 
 ## Movement components
