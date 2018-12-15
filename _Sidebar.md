@@ -3,11 +3,11 @@
 
 #### Setup
 * [Getting Started](getting-started)
-* [Repositories](respositories)
+* [Repositories](repositories)
 * [Client Support](client-support)
 
 #### General Information
-* [Entities](entities)
+* [Entities](Entities)
 * [Components](components)
 * [Systems](systems)
 
