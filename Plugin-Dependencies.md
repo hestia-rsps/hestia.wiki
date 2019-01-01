@@ -1,1 +1,1 @@
-![dependency diagram](https://i.imgur.com/jyxNfo1.png)
+![dependency diagram](https://i.imgur.com/YkynJKr.png)
