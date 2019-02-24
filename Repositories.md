@@ -7,4 +7,5 @@
 ### Dependencies
 All servers require the core library
 * [hestia-server-core.jar](https://github.com/hestia-rsps/hestia-server-core/releases)
+
 Add the release jar to a "libs" folder in the main project directory of a server
