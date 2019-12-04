@@ -4,8 +4,8 @@
 * [Getting Started](getting-started)
 * [Repositories](repositories)
 * [Client Support](client-support)
-#### Content
-#### Core
+#### Game Content
+#### Core Mechanics
 * [Entities](Entities)
 #### Engine
 * [Entity Component Systems](Introduction-to-Entity-Component-Systems)
