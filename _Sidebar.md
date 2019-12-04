@@ -5,7 +5,7 @@
 * [Repositories](repositories)
 * [Client Support](client-support)
 #### Game Content
-**Core Mechanics**
+#### Core Mechanics
 * [Entities](Entities)
 #### Engine
 * [Entity Component Systems](Introduction-to-Entity-Component-Systems)
