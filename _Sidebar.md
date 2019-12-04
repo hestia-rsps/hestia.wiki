@@ -1,12 +1,9 @@
-### [Introduction](home)
-### [Overview](overview)
-
-### Setup
+#### [Introduction](home)
+#### [Overview](overview)
+#### Setup
 * [Getting Started](getting-started)
 * [Repositories](repositories)
 * [Client Support](client-support)
-
-### General Information
 #### Content
   * TODO
 #### Core
