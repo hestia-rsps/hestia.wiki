@@ -1,6 +1,6 @@
 | Name | Definition | Example |
 |---|---|---|
 | Entity | | Player, Mob, Object or Item |
-| Content | Gameplay content ||
+| Content | A gameplay experience made of combined core mechanics ||
 | Server core | Library with shared server functionality ||
-| Core mechanics | The core game mechanics ||
+| Core mechanics | A low-level game interaction ||
