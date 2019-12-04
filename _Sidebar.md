@@ -5,7 +5,6 @@
 * [Repositories](repositories)
 * [Client Support](client-support)
 #### Content
-  * TODO
 #### Core
 * [Entities](Entities)
 #### Engine
