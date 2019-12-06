@@ -6,6 +6,7 @@
 * dialogue https://www.rune-server.ee/runescape-development/rs2-server/snippets/679848-kt-dialogue-system.html#post5579046
 * construction - https://www.rune-server.ee/runescape-development/rs-503-client-server/show-off/683581-592-yet-another-construction-show-off-teemuzz-2.html#post5612026
 * https://kotlinlang.org/docs/reference/type-safe-builders.html
+* https://www.rune-server.ee/runescape-development/rs-503-client-server/projects/603691-dawn-scratch-framework-667-a-3.html#post4943700
 
 ## Storage
 * Database i/o storage etc.. - https://developer.riotgames.com/
