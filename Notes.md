@@ -28,3 +28,4 @@
 * Purpose of an ai: for a player to learn from their behaviours
 * Behaviours
 * https://www.youtube.com/watch?v=1FBGR6vmNeU - Keep it simple
+* Behaviour vs decision trees https://gamedev.stackexchange.com/a/51722/51865
