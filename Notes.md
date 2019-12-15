@@ -15,6 +15,7 @@
 * Have an api to access all the data? - see guild wars api
 * Monitoring player engagement
 * How often a player logs in
+* https://runescape.fandom.com/wiki/Application_programming_interface
 
 ## Ai/bots
 * behavior trees
