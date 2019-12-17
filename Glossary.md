@@ -36,3 +36,4 @@
 | Overlay Window | A `Window` which sits on top of the game screen without interfering with game-play. | Godwars kill count, Vinesweeper points, Soul Wars scoreboard |
 | Chatbox | A `Window` shown on top of the Chat window. | Milestone, Dialogue, Destroy Item, Item Search |
 | Menu | A `Window` shown on the `Control Panel` | Combat Styles, Quest Journal, Inventory, Magic Spellbook, Friends List, Notes |
+| Context Menu | The menu of options displayed when right-clicking on the game screen. | |
