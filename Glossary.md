@@ -46,5 +46,5 @@
 | Slot | A position in a container, either occupied with an `Item` or `Empty` | |
 | Type | The type of item. | Coins, Bones, Sword. |
 | Item | A combination of `Type` and `Quantity` | They pick up the items off of the floor, they found a sword and a shield. |
-| Quantity/Stack | The number of items occupied in a single slot | They have a stack of 400 coins in their inventory. |
+| Amount/Stack | The number of items occupied in a single slot | They have a stack of 400 coins in their inventory. |
 | Distinct | Alias for an `Item` with a fixed stack size of 1. | They have 4 distinct items in their inventory. As they cannot be stacked. |
