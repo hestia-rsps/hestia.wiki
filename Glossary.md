@@ -37,3 +37,14 @@
 | Chatbox | A `Window` shown on top of the Chat window. | Milestone, Dialogue, Destroy Item, Item Search |
 | Menu | A `Window` shown on the `Control Panel` | Combat Styles, Quest Journal, Inventory, Magic Spellbook, Friends List, Notes |
 | Context Menu | The menu of options displayed when right-clicking on the game screen. | |
+
+
+## Containers
+| Name | Definition | Example |
+|---|---|---|
+| Container | A number of `Slot`s able to hold `Items`. | |
+| Slot | A position in a container, either occupied with an `Item` or `Empty` | |
+| Type | The type of item. | Coins, Bones, Sword. |
+| Item | A combination of `Type` and `Quantity` | They pick up the items off of the floor, they found a sword and a shield. |
+| Quantity/Stack | The number of items occupied in a single slot | They have a stack of 400 coins in their inventory. |
+| Distinct | Alias for an `Item` with a fixed stack size of 1. | They have 4 distinct items in their inventory. As they cannot be stacked. |
