@@ -1,4 +1,9 @@
 Reference links to evidence of exact implementation.
+## Useful links
+* http://web.archive.org/web/20111005152247/https://www.runehq.com/
+* http://web.archive.org/web/20111105021117/https://www.tip.it/runescape
+* http://web.archive.org/web/20111104070233/http://www.zybez.net/
+* http://tipsforrs.blogspot.com/2011/11/introduction-welcome-to-runescape.html
 
 # Game message
 | Message | Link |
