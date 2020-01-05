@@ -19,6 +19,7 @@ Reference links to evidence of exact implementation.
 | `X is requesting your assistance.`, `Sending assistance response.`, `You are assisting X.`, `It has been 24 hours since you first helped someone using the Assist System.`, `You can now use it to gain the full amount of XP.`, `You have stopped assisting X.` | [youtube](https://www.youtube.com/watch?v=xKWxeZrPf_0) |
 | `You have earned 0Xp. The assist system is available to you.` | [youtube](https://www.youtube.com/watch?v=ypoa2_CPzfEP) |
 | `That assistance request has timed out.`, `The Assist System is available for you to use.`, `You've earned the maximum XP from the Assist System within a 24-hour period.\nYou can assist again in 24 hours.`, `An assist request has been refused. You can assist again in 24 hours.`, `You've earned the maximum XP (30,000 Xp) from the Assist System within a 24-hour\nperiod.\n You can assist again in 24 hours.` | [youtube](https://www.youtube.com/watch?v=NL8lGndvKOM) |
+| `You have only just made an assistance request` & `You have to wait X seconds before making a new request.` | [youtube](https://www.youtube.com/watch?v=OHU319BcjGw) |
 
 # Dialogue
 | Dialogue | Link |
