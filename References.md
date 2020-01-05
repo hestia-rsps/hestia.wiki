@@ -18,3 +18,8 @@ Reference links to evidence of exact implementation.
 | Dialogue | Link |
 |---|---|
 | Hans | https://www.youtube.com/watch?v=1VdE7naw0Ek |
+
+# Grand exchange
+| Message | Link |
+|---|---|
+| | https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg |
