@@ -18,6 +18,7 @@ Reference links to evidence of exact implementation.
 |---|---|
 | `X is requesting your assistance.`, `Sending assistance response.`, `You are assisting X.`, `It has been 24 hours since you first helped someone using the Assist System.`, `You can now use it to gain the full amount of XP.`, `You have stopped assisting X.` | [youtube](https://www.youtube.com/watch?v=xKWxeZrPf_0) |
 | `You have earned 0Xp. The assist system is available to you.` | [youtube](https://www.youtube.com/watch?v=ypoa2_CPzfEP) |
+| `That assistance request has timed out.` | [youtube](https://www.youtube.com/watch?v=NL8lGndvKOM) |
 
 # Dialogue
 | Dialogue | Link |
