@@ -1,4 +1,4 @@
-List of message types and details of their use
+List of chat message types and details of their use
 
 | Type ID | Description |
 | :---: |:--- |
