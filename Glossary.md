@@ -6,6 +6,11 @@
 | Core mechanics | A low-level game interaction ||
 | Deob | Short for de[obfuscation](https://en.wikipedia.org/wiki/Obfuscation_(software)). Generally referring to a reversed engineered game client. ||
 
+## Client
+| Updating | The method of transmitting player and non-player character information to the client. [In-depth reading](https://patents.google.com/patent/EP2425602B1/en) ||
+| GPI | The method of updating players. Speculated to stand for Global Player Indexing. ||
+| GNP | The method of updating non-player characters. Speculated to stand for Global NPC Positions. ||
+
 ## Content
 
 ## Technical
