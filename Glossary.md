@@ -1,12 +1,15 @@
 | Name | Definition | Example |
 |---|---|---|
-| Entity | | Player, Mob, Object or Item |
+| [Entity](entities) | | Player, Mob, Object or Item |
 | Content | A gameplay experience made of combined core mechanics ||
 | Server core | Library with shared server functionality ||
 | Core mechanics | A low-level game interaction ||
-| Deob | Short for de[obfuscation](https://en.wikipedia.org/wiki/Obfuscation_(software)). Generally referring to a reversed engineered game client. ||
 
 ## Client
+
+| Name | Definition | Example |
+|---|---|---|
+| Deob | Short for de[obfuscation](https://en.wikipedia.org/wiki/Obfuscation_(software)). Generally referring to a reversed engineered game client. ||
 | Updating | The method of transmitting player and non-player character information to the client. [In-depth reading](https://patents.google.com/patent/EP2425602B1/en) ||
 | GPI | The method of updating players. Speculated to stand for Global Player Indexing. ||
 | GNP | The method of updating non-player characters. Speculated to stand for Global NPC Positions. ||
@@ -18,10 +21,8 @@
 |---|---|---|
 | Step | Movement from one `Position` to another. | Walking from Edgeville to Varrock will take 143 steps. |
 | Event | See [Artemis odb contrib](https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/EventBasics) | |
-| Activity | Unused - something being done, no immediate goal | |
-| Action | Unused - something with an aim or goal | |
+| Action | An `Event` performed by an `Entity` a set aim or goal | |
 | Task | A suspendable process | |
-| Job | Paid task | |
 
 ### UI
 
