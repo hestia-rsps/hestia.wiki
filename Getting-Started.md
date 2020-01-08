@@ -28,7 +28,10 @@ Setup the project SDK and Import as a gradle project
 
 ### Setup the Workspace
 
-Create a libs folder and add any [external libraries](https://github.com/hestia-rsps/hestia/wiki/Repositories)
+Create a "libs" folder and add any [external libraries](https://github.com/hestia-rsps/hestia/wiki/Repositories)
+![](https://i.imgur.com/i4bXfG9.png)
+
+If the repository requires a settings file a `settings.example.yaml` will be provided, simply rename it to `settings.yaml` before starting.
 
 The [Hestia game-server](https://github.com/hestia-rsps/hestia) will require a cache added in the directory `/data/cache/`
 This can be specified in the settings.yaml
