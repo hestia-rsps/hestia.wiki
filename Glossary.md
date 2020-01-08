@@ -4,6 +4,7 @@
 | Content | A gameplay experience made of combined core mechanics ||
 | Server core | Library with shared server functionality ||
 | Core mechanics | A low-level game interaction ||
+| Deob | Short for de[obfuscation](https://en.wikipedia.org/wiki/Obfuscation_(software)). Generally referring to a reversed engineered game client. ||
 
 ## Content
 
