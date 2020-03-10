@@ -33,3 +33,16 @@ Reference links to evidence of exact implementation.
 | Message | Link |
 |---|---|
 | | [image](https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg) |
+
+# Soul wars
+| Message | Link |
+|---|---|
+| `The <col=ff0000>red<col=000000> team was victorious! You receive 1 Zeal for your participation in this game.`, `You spend 1 Zeal and receive 4200 Defence experience in return.` | [youtube](https://youtu.be/Us9E_DZT4xw?t=5) |
+| `The blue team has lost control of the soul obelisk.`, `The battle was drawn! You receive 2 Zeal for your participation in this game!`, `<col=ff0000>Warning:<col=000000> a game is currently in progress. If you enter to portal,<br> you will be added to the game as soon as possible.`, `Enter portal.<br>Stay outside.`, `Enter waiting area.<br>Stay outside.`, `The red team has taken control of the eastern graveyard.`, `The blue team has taken control of the soul obelisk.`, `The blue team has lost control of the western graveyard.`, `You can't attack players on your own team.`, `Oh dear, you are dead!` | [youtube](https://www.youtube.com/watch?v=Qbp2sNpmcGI) |
+| `You now have a higher priority to enter a game of Soul Wars.`, `That familiar's owner is on your side.`, `You have run out of Prayer points; you can recharge at an altar.`, `This is not your familiar.`, `If you die, you must wait 15 seconds before you can rejoin the battle.`, `You can only exit this sanctuary, not enter it.`, `A magical force stops you from moving.` | [youtube](https://youtu.be/JkBglTUArwI?t=28) |
+| `Thank you, your abuse report has been received.`, `Your familiar is too far away to use that scroll, or it cannot see you.`, `You have been poisoned!`, `The power of the light fades. Your resistance to melee attacks returns to normal.`, `That's all well and good, but what do I get out of all of<br> this?` | [youtube](https://youtu.be/zTWzmM-eKR4?t=1) |
+| `You left a game of Soul Wars early, and must wait 2 minutes<br> before you can join another.`, `The time is now! Crush their souls!` | [youtube](https://youtu.be/-uKPAUvkr7s?t=28) |
+| `This is a battleground, not a circus.`, `That player does not currently need bandaging.` | [youtube](https://youtu.be/GvchY9sCiRE?t=47) |
+| `Warning: Your activity bar is getting low! Help out in the battle to refill it!`, `You bury the bones and slightly restore your avatar's Slayer level.`, `You bury the bones, but they fail to restore your avatar's Slayer level.` | [youtube](https://youtu.be/orB2hiynjN0?t=41) |
+| `Your Slayer level is not high enough to attack this avatar.` | [youtube](https://youtu.be/F9-63V-ltpk?t=142) |
+| `You can get 5250 Strength experience for every Zeal you spend.`, `You spend 100 Zeal and receive 577500 Strength experience in return.`, `You've just advanced a Strength level! You have reached level 82.`, `Congratulations! You've just reached Combat level 98!` | [youtube](https://youtu.be/RZ_myxfDmAE?t=26) |
