@@ -15,7 +15,10 @@ Reference links to evidence of exact implementation.
 | `Sending trade offer...` `X wishes to trade with you.` | [youtube](https://youtu.be/Z7ifeaiB8s4?t=53) |
 | `You eat the salmon.`, `It heals some health.`, `You don't have enough inventory space to hold that item.` | [image](http://i2.wp.com/dicerz.co.uk/wp-content/uploads/2015/02/hill-giant-bones.png) |
 | `X has joined the party.`, `X has left the party.`, `You leave the party.` | [image](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2086ea76-f680-4f83-bde9-8049a58656c3/d2njsc3-c8b0a0a8-a839-4b8d-af68-5258848b4484.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzIwODZlYTc2LWY2ODAtNGY4My1iZGU5LTgwNDlhNTg2NTZjM1wvZDJuanNjMy1jOGIwYTBhOC1hODM5LTRiOGQtYWY2OC01MjU4ODQ4YjQ0ODQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.hsO1Yg1jdw1D7Kr1MARV4WOegPuDRiCYsOAsXhFQS70) |
-| `You don't have enough inventory space.` | [image](http://junglebiscuit.com/images/runescapekqguide1.png)
+| `You don't have enough inventory space.` | [image](http://junglebiscuit.com/images/runescapekqguide1.png) |
+| `Nothing interesting happens.`, `You can't reach that.` `<col=ff0000>You have unlocked a new music track: <name>` | [image](https://i.vimeocdn.com/video/277292676_1280x880.jpg) |
+| `Please close the interface you have open before setting your audio options.` | [image](https://lh3.googleusercontent.com/proxy/vjGlzD-QyTiPwC9L-v_qK_mmy5hbe0UIpYimCopESuaMZToITioyXuWPUnvddSlCBf-Z7GwngJp1xKvHshASQiRft7yUqvcbKhQz6WZHZ5wLUuxFQYE--aPBPlimDLq-Ntna) |
+| `On this particular world you can only chat using quickchat. If you want to chat freely then please change to a different world.` | [image](https://salsrealm-assets.salmoneus.net/images/tips/quick-chat/qchatreply.png) |
 
 ## Assisting
 | Message| Link |
