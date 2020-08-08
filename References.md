@@ -19,6 +19,8 @@ Reference links to evidence of exact implementation.
 | `Nothing interesting happens.`, `You can't reach that.` `<col=ff0000>You have unlocked a new music track: <name>` | [image](https://i.vimeocdn.com/video/277292676_1280x880.jpg) |
 | `Please close the interface you have open before setting your audio options.` | [image](https://lh3.googleusercontent.com/proxy/vjGlzD-QyTiPwC9L-v_qK_mmy5hbe0UIpYimCopESuaMZToITioyXuWPUnvddSlCBf-Z7GwngJp1xKvHshASQiRft7yUqvcbKhQz6WZHZ5wLUuxFQYE--aPBPlimDLq-Ntna) |
 | `On this particular world you can only chat using quickchat. If you want to chat freely then please change to a different world.` | [image](https://salsrealm-assets.salmoneus.net/images/tips/quick-chat/qchatreply.png) |
+|`You need a fire talisman to be able to access the Fire Altar.`|[image](https://external-preview.redd.it/sEMvbn-HECzRMQnG3TeUMK-P6frvseujSIya23fnEso.png?auto=webp&s=f0ff203050789245d03eb865759db07a4db55b36)|
+|`You don't have sufficient room in your inventory to take this item.` | [image](https://s1.dmcdn.net/v/4am3g1KDuqn2fJAwo/x1080) |
 
 ## Assisting
 | Message| Link |
